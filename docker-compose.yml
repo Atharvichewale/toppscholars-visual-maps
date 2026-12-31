@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: maps
+      POSTGRES_DB: maps
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes: [data:/var/lib/postgresql/data]
+    healthcheck:
+      test: [CMD-SHELL, pg_isready -U maps]
+      interval: 3s
+      retries: 20
+  app:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://maps:${POSTGRES_PASSWORD}@db:5432/maps
+      TEACHER_KEY: ${TEACHER_KEY:?Set TEACHER_KEY in .env}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_URL: ${LLM_URL:-https://api.sarvam.ai/v1/chat/completions}
+      LLM_MODEL: ${LLM_MODEL:-sarvam-105b}
+    ports: ["8000:8000"]
+    depends_on:
+      db: { condition: service_healthy }
+volumes:
+  data:

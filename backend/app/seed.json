@@ -1,0 +1,666 @@
+[
+  {
+    "id": "photo",
+    "title": "Photosynthesis",
+    "subject": "Biology",
+    "art": "photo",
+    "notes": "## What it is\nPhotosynthesis is the process by which green plants make their own food using light energy. It changes light energy into chemical energy stored in glucose. Nearly all food chains depend on it.\n## What the plant needs\nLeaves take in carbon dioxide from the air through tiny pores called stomata. Roots absorb water from the soil, and xylem carries it to the leaves. Sunlight supplies the energy.\n## Where it happens\nIt takes place mainly in leaf cells, inside chloroplasts. Chloroplasts contain chlorophyll, the green pigment that absorbs light, mostly red and blue.\n## Light reactions\nThese happen in the thylakoid membranes and need light. Water is split, which releases oxygen. The captured energy is stored in ATP and NADPH.\n## Calvin cycle\nThis happens in the stroma and does not use light directly. It uses ATP and NADPH to turn carbon dioxide into sugar.\n## What is made\nGlucose is used for respiration or stored as starch. Oxygen leaves the leaf through the stomata as a by-product.\n## What affects the rate\nMore light speeds up the process until another factor limits it. Temperature matters because enzymes work best within a certain range. Low carbon dioxide also slows the rate.",
+    "trick": {
+      "t": "I Love Seeing Oranges Ripen",
+      "h": "The five main ideas in order: Inputs, Location, Stages, Outputs, Rate factors.",
+      "k": "L"
+    },
+    "ideas": [
+      {
+        "id": "photo-1",
+        "label": "Inputs",
+        "link": "needs",
+        "sec": 2,
+        "ev": "Leaves take in carbon dioxide",
+        "note": "Three things the plant must take in before it can make food.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "Sunny Weather Counts",
+          "h": "Sunlight, Water, Carbon dioxide.",
+          "k": "L"
+        },
+        "subs": [
+          {
+            "id": "photo-1-1",
+            "label": "Sunlight",
+            "link": "supplies energy",
+            "sec": 2,
+            "ev": "Sunlight supplies the energy",
+            "note": "Light is the energy source for the whole process.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "photo-1-2",
+            "label": "Water",
+            "link": "absorbed by roots",
+            "sec": 2,
+            "ev": "Roots absorb water from the soil",
+            "note": "Water travels from the roots to the leaves through xylem.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "photo-1-3",
+            "label": "Carbon dioxide",
+            "link": "enters by stomata",
+            "sec": 2,
+            "ev": "carbon dioxide from the air",
+            "note": "This gas enters the leaf through tiny pores called stomata.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "photo-2",
+        "label": "Location",
+        "link": "takes place in",
+        "sec": 3,
+        "ev": "It takes place mainly in leaf cells",
+        "note": "The process happens mainly inside the cells of leaves.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "ChloroPLAST is the PLACE, chloroPHYLL FILLS it with green",
+          "h": "Chloroplast is where it happens. Chlorophyll is the green pigment inside.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "photo-2-1",
+            "label": "Chloroplast",
+            "link": "site",
+            "sec": 3,
+            "ev": "inside chloroplasts",
+            "note": "The part of the leaf cell where photosynthesis takes place.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "photo-2-2",
+            "label": "Chlorophyll",
+            "link": "absorbs light",
+            "sec": 3,
+            "ev": "the green pigment that absorbs light",
+            "note": "The green pigment that captures mostly red and blue light.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "photo-3",
+        "label": "Stages",
+        "link": "happens in",
+        "sec": 4,
+        "ev": "These happen in the thylakoid membranes",
+        "note": "Food is made in two stages, one after the other.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "Switch on the Light before you Cook",
+          "h": "Light reactions come first, Calvin cycle second.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "photo-3-1",
+            "label": "Light reactions",
+            "link": "first stage",
+            "sec": 4,
+            "ev": "stored in ATP and NADPH",
+            "note": "Light splits water, releases oxygen and stores energy in ATP and NADPH.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "photo-3-2",
+            "label": "Calvin cycle",
+            "link": "second stage",
+            "sec": 5,
+            "ev": "turn carbon dioxide into sugar",
+            "note": "Uses the stored energy to build sugar from carbon dioxide.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "photo-4",
+        "label": "Outputs",
+        "link": "makes",
+        "sec": 6,
+        "ev": "Glucose is used for respiration",
+        "note": "What the plant has at the end of the process.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "Ready to GO",
+          "h": "G is for Glucose, O is for Oxygen.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "photo-4-1",
+            "label": "Glucose",
+            "link": "food",
+            "sec": 6,
+            "ev": "stored as starch",
+            "note": "Sugar the plant uses for energy or stores as starch.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "photo-4-2",
+            "label": "Oxygen",
+            "link": "by-product",
+            "sec": 6,
+            "ev": "Oxygen leaves the leaf",
+            "note": "Released into the air through the stomata.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "photo-5",
+        "label": "Rate factors",
+        "link": "is limited by",
+        "sec": 7,
+        "ev": "until another factor limits it",
+        "note": "Conditions that make photosynthesis faster or slower.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "Let The Leaf work",
+          "h": "Light level, Temperature, Low carbon dioxide.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "photo-5-1",
+            "label": "Light level",
+            "link": "speeds up",
+            "sec": 7,
+            "ev": "More light speeds up the process",
+            "note": "More light helps, until something else runs short.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "photo-5-2",
+            "label": "Temperature",
+            "link": "affects enzymes",
+            "sec": 7,
+            "ev": "enzymes work best within a certain range",
+            "note": "Enzymes slow down when it is too cold or too hot.",
+            "low": true,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "photo-5-3",
+            "label": "Low carbon dioxide",
+            "link": "slows",
+            "sec": 7,
+            "ev": "Low carbon dioxide also slows the rate",
+            "note": "Too little carbon dioxide holds the process back.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "water",
+    "title": "The water cycle",
+    "subject": "Geography",
+    "art": "water",
+    "notes": "## Overview\nWater moves continuously between the oceans, the air and the land. The Sun provides the energy, and gravity pulls water back down.\n## Evaporation and transpiration\nThe Sun heats water in oceans, rivers and lakes, and it turns into water vapour. Plants also release vapour from their leaves, which is called transpiration.\n## Condensation\nAs moist air rises it cools. The vapour turns into tiny droplets around dust particles and forms clouds.\n## Precipitation\nWhen droplets join and become heavy, they fall as rain, snow, sleet or hail.\n## Runoff and groundwater\nSome water flows over the land into streams and rivers as runoff. Some soaks into the soil, which is called infiltration, and is stored underground as groundwater.\n## Human effects\nCutting forests reduces transpiration. Concrete surfaces increase runoff and can cause floods. Pumping too much groundwater lowers the water table.",
+    "trick": {
+      "t": "Rain Clouds Pour On Houses",
+      "h": "The five main ideas in order: Rising, Condensation, Precipitation, On the ground, Human effects.",
+      "k": "L"
+    },
+    "ideas": [
+      {
+        "id": "water-1",
+        "label": "Rising",
+        "link": "begins with",
+        "sec": 2,
+        "ev": "The Sun heats water",
+        "note": "Liquid water becomes vapour and enters the air.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "E for Earth, T for Trees",
+          "h": "Evaporation is from open water on Earth. Transpiration is from trees and other plants.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "water-1-1",
+            "label": "Evaporation",
+            "link": "from open water",
+            "sec": 2,
+            "ev": "it turns into water vapour",
+            "note": "Heat from the Sun turns surface water into vapour.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "water-1-2",
+            "label": "Transpiration",
+            "link": "from plants",
+            "sec": 2,
+            "ev": "Plants also release vapour from their leaves",
+            "note": "Plants add water vapour to the air through their leaves.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "water-2",
+        "label": "Condensation",
+        "link": "then",
+        "sec": 3,
+        "ev": "As moist air rises it cools",
+        "note": "Rising air cools, so its vapour becomes liquid again.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "Three Cs: Cold air, Condensation, Clouds",
+          "h": "Rising air cools, vapour condenses, and clouds form.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "water-2-1",
+            "label": "Clouds",
+            "link": "forms",
+            "sec": 3,
+            "ev": "forms clouds",
+            "note": "Tiny droplets gather around dust and make clouds.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "water-3",
+        "label": "Precipitation",
+        "link": "returns as",
+        "sec": 4,
+        "ev": "they fall as rain, snow, sleet or hail",
+        "note": "Heavy droplets fall back to the ground.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "Really Silly Snowmen Hide",
+          "h": "Rain, Snow, Sleet, Hail.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "water-3-1",
+            "label": "Rain, snow, sleet, hail",
+            "link": "types",
+            "sec": 4,
+            "ev": "rain, snow, sleet or hail",
+            "note": "The four forms of falling water in these notes.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "water-4",
+        "label": "On the ground",
+        "link": "collects as",
+        "sec": 5,
+        "ev": "Some water flows over the land",
+        "note": "Water either flows over the land or sinks into it.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "Water needs a RIG",
+          "h": "Runoff, Infiltration, Groundwater.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "water-4-1",
+            "label": "Runoff",
+            "link": "flows over land",
+            "sec": 5,
+            "ev": "into streams and rivers as runoff",
+            "note": "Water that reaches rivers across the surface.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "water-4-2",
+            "label": "Infiltration",
+            "link": "soaks in",
+            "sec": 5,
+            "ev": "which is called infiltration",
+            "note": "Water sinking into the soil.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "water-4-3",
+            "label": "Groundwater",
+            "link": "stored below",
+            "sec": 5,
+            "ev": "stored underground as groundwater",
+            "note": "Water held under the surface.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "water-5",
+        "label": "Human effects",
+        "link": "is changed by",
+        "sec": 6,
+        "ev": "Cutting forests reduces transpiration",
+        "note": "People change how water moves.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "Don't Cut Ours",
+          "h": "Deforestation, Concrete, Over-pumping.",
+          "k": "L"
+        },
+        "subs": [
+          {
+            "id": "water-5-1",
+            "label": "Deforestation",
+            "link": "reduces vapour",
+            "sec": 6,
+            "ev": "Cutting forests",
+            "note": "Fewer trees means less transpiration.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "water-5-2",
+            "label": "Concrete",
+            "link": "adds runoff",
+            "sec": 6,
+            "ev": "Concrete surfaces increase runoff",
+            "note": "Water cannot soak in, so floods become more likely.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "water-5-3",
+            "label": "Over-pumping",
+            "link": "lowers water table",
+            "sec": 6,
+            "ev": "lowers the water table",
+            "note": "Taking too much groundwater lowers its level.",
+            "low": true,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "french",
+    "title": "The French Revolution",
+    "subject": "History",
+    "art": "french",
+    "notes": "## Causes\nFrench society was divided into three estates. The Third Estate paid most of the taxes but had little power. Wars left the state in debt, and poor harvests raised the price of bread. Enlightenment ideas questioned the power of kings.\n## Events of 1789\nThe Estates-General met in May 1789. The Third Estate then formed the National Assembly. On 14 July 1789 a crowd stormed the Bastille, a royal prison in Paris.\n## Rights and reform\nIn August 1789 the Assembly ended feudal privileges and adopted the Declaration of the Rights of Man and of the Citizen. It stated that men are born free and equal in rights.\n## Republic and Terror\nThe monarchy was abolished in September 1792, and Louis XVI was executed in January 1793. During the Reign of Terror, thousands were executed. It ended after Robespierre fell in July 1794.\n## Rise of Napoleon\nA five-man Directory ruled from 1795 but was weak and unpopular. Napoleon Bonaparte took power in a coup in November 1799.",
+    "trick": {
+      "t": "Crowds Of Rebels Removed Nobles",
+      "h": "The five main ideas in order: Causes, Outbreak, Reforms, Republic, Napoleon.",
+      "k": "L"
+    },
+    "ideas": [
+      {
+        "id": "french-1",
+        "label": "Causes",
+        "link": "was caused by",
+        "sec": 1,
+        "ev": "divided into three estates",
+        "note": "Social, money and political problems built up together.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "Unfair Debts Enrage",
+          "h": "Unequal estates, Debt and bread prices, Enlightenment ideas.",
+          "k": "L"
+        },
+        "subs": [
+          {
+            "id": "french-1-1",
+            "label": "Unequal estates",
+            "link": "social",
+            "sec": 1,
+            "ev": "paid most of the taxes but had little power",
+            "note": "The Third Estate carried the tax burden without a real say.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "french-1-2",
+            "label": "Debt and bread prices",
+            "link": "economic",
+            "sec": 1,
+            "ev": "poor harvests raised the price of bread",
+            "note": "The state was in debt while food became costly.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "french-1-3",
+            "label": "Enlightenment ideas",
+            "link": "political",
+            "sec": 1,
+            "ev": "questioned the power of kings",
+            "note": "New ideas made people doubt royal power.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "french-2",
+        "label": "Outbreak, 1789",
+        "link": "began with",
+        "sec": 2,
+        "ev": "The Estates-General met in May 1789",
+        "note": "A political meeting turned into a revolution.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "NAB the king",
+          "h": "National Assembly first, then the Bastille.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "french-2-1",
+            "label": "National Assembly",
+            "link": "formed by",
+            "sec": 2,
+            "ev": "formed the National Assembly",
+            "note": "The Third Estate set up its own assembly.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "french-2-2",
+            "label": "Fall of the Bastille",
+            "link": "14 July",
+            "sec": 2,
+            "ev": "stormed the Bastille",
+            "note": "A Paris crowd attacked a royal prison.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "french-3",
+        "label": "Reforms",
+        "link": "led to",
+        "sec": 3,
+        "ev": "ended feudal privileges",
+        "note": "The Assembly removed old privileges and set out rights.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "Reforms bring Rights",
+          "h": "Both words start with R.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "french-3-1",
+            "label": "Declaration of Rights",
+            "link": "August 1789",
+            "sec": 3,
+            "ev": "born free and equal in rights",
+            "note": "A statement of the rights of men and citizens.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "french-4",
+        "label": "Republic",
+        "link": "became",
+        "sec": 4,
+        "ev": "The monarchy was abolished",
+        "note": "France stopped being a monarchy in 1792.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "K comes before R",
+          "h": "King executed first, then the Reign of Terror.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "french-4-1",
+            "label": "King executed",
+            "link": "January 1793",
+            "sec": 4,
+            "ev": "Louis XVI was executed",
+            "note": "Louis XVI was put to death.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "french-4-2",
+            "label": "Reign of Terror",
+            "link": "until 1794",
+            "sec": 4,
+            "ev": "thousands were executed",
+            "note": "A period of mass executions, ending after Robespierre fell.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      },
+      {
+        "id": "french-5",
+        "label": "Napoleon",
+        "link": "ended with",
+        "sec": 5,
+        "ev": "Napoleon Bonaparte took power",
+        "note": "A military leader replaced a weak government.",
+        "low": false,
+        "icon": "",
+        "confirmed": false,
+        "trick": {
+          "t": "DC, like the current",
+          "h": "Directory first, then the Coup.",
+          "k": ""
+        },
+        "subs": [
+          {
+            "id": "french-5-1",
+            "label": "The Directory",
+            "link": "from 1795",
+            "sec": 5,
+            "ev": "A five-man Directory ruled",
+            "note": "A weak and unpopular government.",
+            "low": false,
+            "icon": "",
+            "confirmed": false
+          },
+          {
+            "id": "french-5-2",
+            "label": "Coup of 1799",
+            "link": "November",
+            "sec": 5,
+            "ev": "in a coup in November 1799",
+            "note": "How Napoleon came to power.",
+            "low": true,
+            "icon": "",
+            "confirmed": false
+          }
+        ]
+      }
+    ]
+  }
+]
